@@ -1,11 +1,3 @@
-
-import os
-
-# Specify the directory path
-directory = "/"
-
-# Print the contents of the directory
-contents = os.listdir(directory)
-
-for item in contents:
-    print(item)
+a=int(input("enter a number1: "))
+b=int(input("wnter a number2: "))
+print("the average these two number is",(a+b)/2)
